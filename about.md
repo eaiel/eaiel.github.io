@@ -7,6 +7,7 @@ description: >
 hide_description: true
 ---
 
+<div class="whoami-row">
 <div class="term" role="region" aria-label="Quick profile">
 <div class="vine vine-left" aria-hidden="true"><img src="{{ '/assets/img/vines/vine-left.svg' | relative_url }}" alt=""></div>
 <p><span class="t-pink">eaielportfolio:~$</span> <span class="t-wht">whoami</span></p>
@@ -19,12 +20,17 @@ hide_description: true
 </div>
 <p><span class="t-pink">eaielportfolio:~$</span> <span class="t-cur" aria-hidden="true"></span></p>
 </div>
+<figure class="photo-frame">
+<img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Eaiel (Angel) Camilotes">
+<figcaption>angel.jpg</figcaption>
+</figure>
+</div>
 
 <!--author-->
 
 ## eaiel_camilotes
 
-I sit where operations meets IT. By day, I audit, organize, and document processes for 30+ location, multi-brand restaurant group, turning messy workflows into guides teams actually use. Outside of that, I'm building hands-on projects in mainframe computing and networking and stacking certifications on my way into IT and security.
+I sit where operations meets IT. By day, I audit, organize, and document processes for a 30+ location, multi-brand restaurant group, turning messy workflows into guides teams actually use. Outside of that, I'm building hands-on projects in mainframe computing and networking and stacking certifications on my way into IT and security.
 {:.lead}
 
 1. this list will be replaced by the toc
@@ -69,4 +75,17 @@ I sit where operations meets IT. By day, I audit, organize, and document process
   </a>
 </div>
 <p class="t-pf"><span>F3=<a href="{{ '/projects/' | relative_url }}">All Projects</a></span><span>F4=<a href="{{ '/resume/' | relative_url }}">Resume</a></span><span>F5=<a href="{{ '/certifications/' | relative_url }}">Certs</a></span></p>
+</div>
+
+## contact
+
+<div class="term term-cta" role="region" aria-label="Contact">
+<p><span class="t-pink">eaielportfolio:~$</span> <span class="t-wht">contact --hire</span></p>
+<div class="t-who">
+<span class="t-dim">EMAIL</span><a href="mailto:edcamilotes@gmail.com">edcamilotes@gmail.com</a>
+<span class="t-dim">LINKEDIN</span><a href="https://www.linkedin.com/in/eaiel-camilotes-4a5aa32ba">linkedin.com/in/eaiel-camilotes</a>
+<span class="t-dim">RESUME</span><a href="{{ '/assets/img/resume.pdf' | relative_url }}" download>resume.pdf</a>
+<span class="t-dim">STATUS</span><span class="t-yel">Open to help desk, IT support &amp; security roles</span>
+</div>
+<p><span class="t-pink">eaielportfolio:~$</span> <span class="t-cur" aria-hidden="true"></span></p>
 </div>
