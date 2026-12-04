@@ -322,3 +322,7 @@ $crt-dark:  #cbbfa6;  /* monitor plastic, shadow */
 .term .t-cur { background: $t-pink; }
 
 .term .t-shot::before { background-color: rgba(232, 155, 211, .28); }
+/* Wider content column on large screens */
+@media screen and (min-width: 1200px) {
+  .content { max-width: 60rem; }
+}
