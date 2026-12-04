@@ -154,3 +154,77 @@ html body.dark-mode .resume-contact { color: #e3bdd6; }
   }
   input, textarea, [contenteditable="true"] { cursor: text; }
 }
+/* ===== About page updates ===== */
+
+/* #1: hide the theme's default photo + duplicate caption */
+.layout-about article > img.avatar,
+.layout-about article > img.avatar + p {
+  display: none;
+}
+
+/* #2: whoami terminal + square photo side by side */
+.whoami-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin: 3.5rem 0 2rem;
+}
+.whoami-row .term {
+  flex: 1 1 auto;
+  margin: 0;
+}
+.photo-frame {
+  flex: 0 0 150px;
+  margin: 0;
+  padding: .5rem .5rem .4rem;
+  background: #0f1a12;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px #4a2d45 inset,
+    0 0 0 4px #e6dcc8,
+    0 0 0 5px #cbbfa6,
+    0 10px 30px rgba(15, 26, 18, .18);
+}
+.photo-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.photo-frame figcaption {
+  margin-top: .4rem;
+  font-family: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  font-size: .75rem;
+  color: #e89bd3;
+  text-align: center;
+}
+@media (max-width: 760px) {
+  .whoami-row { flex-direction: column-reverse; }
+  .whoami-row .term { width: 100%; }
+  .photo-frame { flex-basis: auto; width: 150px; }
+}
+
+/* #5: contact terminal links */
+.term-cta { margin-top: 2rem; }
+.term-cta a {
+  color: #e89bd3;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(232, 155, 211, .5);
+}
+.term-cta a:hover { border-bottom-style: solid; }
+
+/* #6: bring the sidebar's pinks and purples into the terminals */
+.term {
+  box-shadow:
+    0 0 0 1px #4a2d45 inset,
+    0 0 0 4px #e6dcc8,
+    0 0 0 5px #cbbfa6,
+    0 10px 30px rgba(15, 26, 18, .18);
+}
+.term .t-card { border-color: #5a3a57; }
+.term .t-card:hover,
+.term .t-card:focus { border-color: #e89bd3; }
+.term .t-id,
+.term .t-tags { color: #c9a7e0; }
+.term .t-dim { color: #b48fb0; }
