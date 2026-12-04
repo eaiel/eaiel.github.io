@@ -8,51 +8,53 @@ title: Resume
             border-radius: 10px; box-shadow: 0 4px 16px rgba(0,0,0,0.08);">
 
 <div style="text-align: center; margin-bottom: 1.5rem;">
-  <h2 style="margin-bottom: 0.2rem;">Eaiel Camilotes</h2>
+  <h2 style="margin-bottom: 0.2rem;">Eaiel (Angel) Camilotes</h2>
   <p class="resume-contact" style="margin: 0;">edcamilotes@gmail.com &nbsp;·&nbsp; Raleigh, NC &nbsp;·&nbsp; <a href="https://github.com/eaiel">github.com/eaiel</a></p>
 </div>
 
 ---
 
 ### Professional Summary
-Cybersecurity and IT student with hands-on experience in technical support, documentation, and data management. Currently building operational systems and training materials at a multi-brand restaurant group while shadowing a corporate IT team. Comfortable working independently, picking up tools fast, and translating technical processes into clear documentation. Seeking an entry-level security or IT support role where I can grow my technical skills and contribute from day one.
+Cybersecurity and IT student and IT intern with experience in security policy, phishing simulation, and network configuration. Four years of customer service and training experience in high-volume settings.
 
 ### Education
 
-**B.S., Cybersecurity and Information Technology** — East Carolina University, Project Kitty Hawk (Remote), Greenville, NC  
-*June 2024 – May 2027 (Expected)*
+**B.S., Cybersecurity and Information Technology** | East Carolina University (Online), Greenville, NC  
+*June 2024 – May 2027 (Expected)* · GPA: 3.3  
+Relevant Coursework: Network Environment I & II, Cyberinfrastructure Security, Ethical Hacking and Penetration Testing
 
-**Associate in Science** — Wake Technical Community College (Hybrid), Raleigh, NC  
+**Associate in Science** | Wake Technical Community College, Raleigh, NC  
 *August 2021 – December 2023*
-
-### Technical Skills
-**Proficient:** Microsoft 365 (SharePoint, Excel, PowerPoint, Word), CrunchTime NetChef, Tripleseat, Claude AI  
-**Familiar:** Python, C, C++, Java, Visual Basic, Power BI, Power Automate  
-**IT & Data:** Data entry, documentation, troubleshooting, inventory tracking, Active Directory basics, network foundations
-
-### Certifications
-- Google AI Essentials — Google, Issued June 2026
-- Cybersecurity Foundations — Google, Issued July 2026
 
 ### Work Experience
 
-**Information Technology Intern** — LM Restaurants, Raleigh, NC  
+**Information Technology Intern** | LM Restaurants, Raleigh, NC  
 *June 2026 – Present*
-- Gaining hands-on exposure to real-world IT infrastructure, support operations, and internal systems
-- Assist with IT-related tasks and documentation while developing applied knowledge of enterprise-level technology environments
+- Researched and drafted a 7-page AI acceptable use policy for the IT Director, comparing vendor security controls (SSO, MFA, audit logs, data retention), assessing Microsoft 365 connector permissions, and addressing PCI DSS, prompt injection, and incident response
+- Designed and launched a KnowBe4 phishing simulation for the IT department to test staff awareness of social engineering threats
+- Built Power BI dashboards analyzing Freshdesk ticket volume, resolution time, and recurring issues, plus hardware inventory data; presented findings and recommendations to executive leadership
 
-**Business Administration Intern** — LM Restaurants, Raleigh, NC  
+**Business Administration Intern** | LM Restaurants, Raleigh, NC  
 *August 2025 – Present*
-- Build and maintain SOPs, training guides, and rollout documentation supporting new menu and food program launches across 24+ restaurant locations
-- Manage end-to-end recipe documentation for multiple brands: collecting, formatting, auditing, and preparing materials for print and distribution
-- Create visual aids, data reports, and internal communications used by project management, training, and marketing
-- Support data management and task tracking through SmartSheet and Excel, improving cross-team visibility and workflow efficiency
+- Write and maintain SOPs, training guides, and rollout documentation for new menu launches across a 30+ location, multi-brand restaurant group
+- Audit and standardize recipe documentation across multiple brands, ensuring accuracy and consistency before print and distribution
+- Track cross-team projects in SmartSheet and Excel, improving visibility for project management, training, and marketing teams
 
-**Certified Trainer** — Olive Garden, Holly Springs, NC  
+**Certified Trainer** | Olive Garden, Holly Springs, NC  
 *April 2021 – August 2025*
-- Trained dozens of new team members across multiple roles including host, server, busser, line cook, and to-go specialist in a high-volume, customer-facing environment
-- Served as a go-to resource for questions, procedures, and operational consistency during peak service
-- Maintained high standards for customer service and training quality across role transitions and onboarding cycles
+- Trained 20+ team members across five roles (host, server, busser, line cook, to-go) in a high-volume restaurant
+- Served as the go-to resource for procedural questions and problem-solving during peak service
+- Resolved guest concerns and kept service consistent under pressure, maintaining customer service standards across onboarding cycles
+
+### Technical Skills
+**Networking:** Cisco Packet Tracer, TCP/IP, DHCP, DNS, VLANs, WPA2, wireless site surveys  
+**Security:** KnowBe4 phishing simulation, security policy development, risk assessment  
+**Systems:** Linux (Ubuntu), SSH, MySQL, IBM z/OS, Python (basic)  
+**Tools:** Freshdesk, Power BI, Microsoft 365, SharePoint, SmartSheet, Claude AI
+
+### Certifications
+- Google AI Essentials | Google, June 2026
+- Foundations of Cybersecurity | Google, July 2026
 
 </div>
 
