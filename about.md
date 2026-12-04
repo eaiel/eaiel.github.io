@@ -20,8 +20,14 @@ hide_description: true
 </div>
 <p><span class="t-pink">eaielportfolio:~$</span> <span class="t-cur" aria-hidden="true"></span></p>
 </div>
-<figure class="photo-frame">
-<img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Eaiel (Angel) Camilotes">
+<figure class="crt">
+<div class="vine vine-right crt-vine" aria-hidden="true"><img src="{{ '/assets/img/vines/vine-right.svg' | relative_url }}" alt=""></div>
+<div class="crt-bezel">
+<div class="crt-screen"><img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Eaiel (Angel) Camilotes"></div>
+<div class="crt-chin"><span class="crt-led"></span><span class="crt-btns"><i></i><i></i><i></i><i></i></span></div>
+</div>
+<div class="crt-neck"></div>
+<div class="crt-base"></div>
 </figure>
 </div>
 
