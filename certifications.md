@@ -7,5 +7,5 @@ description: >
 
 #Certifications
 
-- ***Google AI Essentials*** - Google, June 2026
-- ***Foundations of Cybersecurity*** - Google, June 2026
+- ***Google AI Essentials*** | Google, June 2026
+- ***Foundations of Cybersecurity*** | Google, July 2026
