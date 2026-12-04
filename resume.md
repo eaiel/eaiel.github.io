@@ -45,7 +45,14 @@ Relevant Coursework: Network Environment I & II, Cyberinfrastructure Security, E
 - Trained 20+ team members across five roles (host, server, busser, line cook, to-go) in a high-volume restaurant
 - Served as the go-to resource for procedural questions and problem-solving during peak service
 - Resolved guest concerns and kept service consistent under pressure, maintaining customer service standards across onboarding cycles
+- 
+### Projects
+**Wireless Networking** | Cisco Packet Tracer
+- Built four wired and wireless topologies, configuring DHCP, DNS, WPA2 security, and three-VLAN segmentation with inter-VLAN routing
 
+**IBM Z Mainframe Computing** | z/OS, JCL, LinuxONE
+- Ran JCL batch jobs on z/OS and deployed an Ubuntu server on LinuxONE over SSH with MySQL
+- 
 ### Technical Skills
 **Networking:** Cisco Packet Tracer, TCP/IP, DHCP, DNS, VLANs, WPA2, wireless site surveys  
 **Security:** KnowBe4 phishing simulation, security policy development, risk assessment  
