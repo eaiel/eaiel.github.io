@@ -163,6 +163,9 @@ $t-accent:  #f2b5d4;  /* tags + status: soft pink */
 $t-pink:    #e89bd3;  /* prompts, links, cursor */
 $t-line:    #4a2d45;  /* inner borders */
 $t-card:    #5a3a57;  /* card borders */
+$crt-light: #efe6d2;  /* monitor plastic, light */
+$crt-mid:   #e2d6bd;  /* monitor plastic, mid */
+$crt-dark:  #cbbfa6;  /* monitor plastic, shadow */
 
 /* Hide the theme's default photo + duplicate caption */
 .layout-about article > img.avatar,
@@ -170,7 +173,7 @@ $t-card:    #5a3a57;  /* card borders */
   display: none;
 }
 
-/* whoami terminal + photo, matching heights */
+/* whoami terminal + CRT, matching heights */
 .whoami-row {
   display: flex;
   align-items: stretch;
@@ -181,47 +184,120 @@ $t-card:    #5a3a57;  /* card borders */
   flex: 1 1 auto;
   margin: 0;
 }
-.photo-frame {
-  flex: 0 0 170px;
+
+/* ---------- CRT monitor photo frame ---------- */
+.crt {
+  position: relative;
+  flex: 0 0 180px;
   display: flex;
   flex-direction: column;
   margin: 0;
-  padding: .5rem;
-  background: $t-bg;
-  border-radius: 8px;
+}
+.crt-bezel {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 10px 0;
+  background: linear-gradient(180deg, $crt-light 0%, $crt-mid 100%);
+  border-radius: 10px 10px 6px 6px;
   box-shadow:
-    0 0 0 1px $t-line inset,
-    0 0 0 4px #e6dcc8,
-    0 0 0 5px #cbbfa6,
+    inset 0 2px 0 rgba(255, 255, 255, .6),
+    inset 0 -3px 0 rgba(0, 0, 0, .08),
+    0 0 0 1px $crt-dark,
     0 10px 30px rgba(26, 18, 32, .2);
 }
-.photo-frame img {
-  display: block;
+.crt-screen {
+  position: relative;
   flex: 1 1 auto;
   min-height: 0;
+  background: $t-bg;
+  border-radius: 14px / 18px;
+  overflow: hidden;
+  box-shadow: 0 0 0 3px $crt-dark, 0 0 0 4px #b9ab8f;
+}
+.crt-screen img {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: center 25%;
-  border-radius: 4px;
 }
+.crt-screen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    repeating-linear-gradient(to bottom, rgba(0, 0, 0, .18) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at center, transparent 55%, rgba(26, 18, 32, .55) 100%);
+}
+.crt-chin {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 22px;
+  padding: 0 4px;
+}
+.crt-led {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: $t-pink;
+  box-shadow: 0 0 6px $t-pink;
+}
+.crt-btns { display: flex; gap: 4px; }
+.crt-btns i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: $crt-dark;
+  box-shadow: inset 0 1px 1px rgba(0, 0, 0, .25);
+}
+.crt-neck {
+  width: 40%;
+  height: 8px;
+  margin: 0 auto;
+  background: $crt-dark;
+  clip-path: polygon(15% 0, 85% 0, 100% 100%, 0 100%);
+}
+.crt-base {
+  width: 70%;
+  height: 8px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, $crt-mid, $crt-dark);
+  border-radius: 6px 6px 3px 3px;
+  box-shadow: 0 4px 10px rgba(26, 18, 32, .15);
+}
+
+/* vines across the monitor top and down its right side */
+.crt .crt-vine {
+  left: 2px;
+  right: -29px;
+  top: -49px;
+  bottom: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
 @media (max-width: 760px) {
   .whoami-row { flex-direction: column-reverse; }
   .whoami-row .term { width: 100%; }
-  .photo-frame { flex-basis: auto; width: 160px; align-self: center; }
-  .photo-frame img { height: auto; aspect-ratio: 1 / 1; }
+  .crt { flex-basis: auto; width: 190px; align-self: center; margin-bottom: 1rem; }
+  .crt-screen { flex: none; aspect-ratio: 1 / 1; }
+  .crt .crt-vine { width: auto; bottom: auto; height: 56px; }
 }
 
-/* Contact terminal links */
+/* ---------- Contact terminal links ---------- */
 .term-cta { margin-top: 2rem; }
-.term-cta a {
-  color: $t-pink;
-  text-decoration: none;
-  border-bottom: 1px dashed rgba(232, 155, 211, .5);
+.term.term-cta a {
+  color: $t-pink !important;
+  border-bottom: 1px dashed rgba(232, 155, 211, .5) !important;
 }
-.term-cta a:hover { border-bottom-style: solid; }
+.term.term-cta a:hover { border-bottom-style: solid !important; }
 
-/* Purple/pink terminals (green text and vines stay) */
+/* ---------- Purple/pink terminals (green text and vines stay) ---------- */
 .term {
   background: $t-bg;
   box-shadow:
@@ -238,13 +314,13 @@ $t-card:    #5a3a57;  /* card borders */
 .term .t-yel,
 .term .t-tags { color: $t-accent; }
 
-.term .t-card { border-color: $t-card; }
-.term .t-card:hover,
-.term .t-card:focus { border-color: $t-pink; }
-
-.term .t-cur {
-  background: $t-pink;
-  border-color: $t-pink;
+.term a.t-card { border-color: $t-card !important; }
+.term a.t-card:hover,
+.term a.t-card:focus-visible {
+  border-color: $t-pink !important;
+  box-shadow: 0 0 14px rgba(232, 155, 211, .3);
 }
+
+.term .t-cur { background: $t-pink; }
 
 .term .t-shot::before { background-color: rgba(232, 155, 211, .28); }
