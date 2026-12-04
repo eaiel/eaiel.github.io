@@ -24,7 +24,7 @@ hide_description: true
 
 ## eaiel_camilotes
 
-I sit where operations meets IT. By day, I audit, organize, and document processes for ~12 restaurant brands, turning messy workflows into guides teams actually use. Outside of that, I'm building hands-on projects in mainframe computing and networking and stacking certifications on my way into IT and security.
+I sit where operations meets IT. By day, I audit, organize, and document processes for 30+ location, multi-brand restaurant group, turning messy workflows into guides teams actually use. Outside of that, I'm building hands-on projects in mainframe computing and networking and stacking certifications on my way into IT and security.
 {:.lead}
 
 1. this list will be replaced by the toc
