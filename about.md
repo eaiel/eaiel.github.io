@@ -22,7 +22,6 @@ hide_description: true
 </div>
 <figure class="photo-frame">
 <img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Eaiel (Angel) Camilotes">
-<figcaption>angel.jpg</figcaption>
 </figure>
 </div>
 
