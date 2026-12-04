@@ -326,3 +326,11 @@ $crt-dark:  #cbbfa6;  /* monitor plastic, shadow */
 @media screen and (min-width: 1200px) {
   .content { max-width: 60rem; }
 }
+/* Dark mode: swap the cream rings for muted plum */
+body.dark-mode .term {
+  box-shadow:
+    0 0 0 1px $t-line inset,
+    0 0 0 4px #3a2a38,
+    0 0 0 5px #4e3a4b,
+    0 10px 30px rgba(0, 0, 0, .35);
+}
