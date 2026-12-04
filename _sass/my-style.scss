@@ -242,10 +242,8 @@ $t-card:    #5a3a57;  /* card borders */
 .term .t-card:hover,
 .term .t-card:focus { border-color: $t-pink; }
 
-.term .t-cur,
-.term .t-cur::before {
+.term .t-cur {
   background: $t-pink;
-  color: $t-pink;
   border-color: $t-pink;
 }
 
