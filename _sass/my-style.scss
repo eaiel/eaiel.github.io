@@ -193,6 +193,9 @@ $crt-dark:  #cbbfa6;  /* monitor plastic, shadow */
   background: $t-pink;
   clip-path: px-steps(8px);
 }
+.pxframe > .pxframe-inner {
+  margin: 0; /* theme adds a bottom margin to a figure's first child */
+}
 .pxframe-inner {
   padding: 4px;
   background: #4a1f45;
