@@ -9,7 +9,7 @@ hide_description: true
 
 <div class="whoami-row">
 <div class="term" role="region" aria-label="Quick profile">
-<div class="vine vine-left" aria-hidden="true"><img src="{{ '/assets/img/vines/vine-left.svg' | relative_url }}" alt=""></div>
+<div class="t-win" aria-hidden="true"><span class="t-win-btns"><i></i><i></i><i></i></span><span>whoami.exe</span><span class="t-win-grip"></span></div>
 <p><span class="t-pink">eaielportfolio:~$</span> <span class="t-wht">whoami</span></p>
 <div class="t-who">
 <span class="t-dim">NAME</span><span class="t-wht">Eaiel "Angel" Camilotes</span>
@@ -20,14 +20,8 @@ hide_description: true
 </div>
 <p><span class="t-pink">eaielportfolio:~$</span> <span class="t-cur" aria-hidden="true"></span></p>
 </div>
-<figure class="crt">
-<div class="vine vine-right crt-vine" aria-hidden="true"><img src="{{ '/assets/img/vines/vine-right.svg' | relative_url }}" alt=""></div>
-<div class="crt-bezel">
-<div class="crt-screen"><img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Eaiel (Angel) Camilotes"></div>
-<div class="crt-chin"><span class="crt-led"></span><span class="crt-btns"><i></i><i></i><i></i><i></i></span></div>
-</div>
-<div class="crt-neck"></div>
-<div class="crt-base"></div>
+<figure class="pxframe">
+<div class="pxframe-inner"><img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Eaiel (Angel) Camilotes"></div>
 </figure>
 </div>
 
@@ -40,8 +34,8 @@ I sit where operations meets IT. By day, I audit, organize, and document process
 
 ## portfolio
 
-<div class="term" style="margin-top:3.5rem">
-<div class="vine vine-right" aria-hidden="true"><img src="{{ '/assets/img/vines/vine-right.svg' | relative_url }}" alt=""></div>
+<div class="term" style="margin-top:2rem">
+<div class="t-win" aria-hidden="true"><span class="t-win-btns"><i></i><i></i><i></i></span><span>portfolio.exe</span><span class="t-win-grip"></span></div>
 <p class="t-bar"><span>Menu  Utilities  Options  Help</span><span>EAIEL.PORTFOLIO</span></p>
 <p class="t-cmd">Command ===&gt; <span class="t-wht">LIST PROJECTS</span></p>
 <div class="t-grid">
@@ -82,6 +76,7 @@ I sit where operations meets IT. By day, I audit, organize, and document process
 ## contact
 
 <div class="term term-cta" role="region" aria-label="Contact">
+<div class="t-win" aria-hidden="true"><span class="t-win-btns"><i></i><i></i><i></i></span><span>contact.exe</span><span class="t-win-grip"></span></div>
 <p><span class="t-pink">eaielportfolio:~$</span> <span class="t-wht">contact --hire</span></p>
 <div class="t-who">
 <span class="t-dim">EMAIL</span><a href="mailto:edcamilotes@gmail.com">edcamilotes@gmail.com</a>

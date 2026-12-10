@@ -11,6 +11,7 @@ sitemap: false
 ---
 
 <div class="term" style="margin-top:2rem">
+<div class="t-win" aria-hidden="true"><span class="t-win-btns"><i></i><i></i><i></i></span><span>prj003.exe</span><span class="t-win-grip"></span></div>
 <p class="t-bar"><span>Menu  Utilities  Options  Help</span><span>PRJ003</span></p>
 <p class="t-cmd">Command ===&gt; <span class="t-wht">OPEN SECURITY.GOVERNANCE</span></p>
 <p class="t-title" style="font-size:1.2rem;margin:.6rem 0 .4rem">AI Security Assessment and Acceptable Use Policy</p>
