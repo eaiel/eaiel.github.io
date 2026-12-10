@@ -95,7 +95,9 @@ theme: jekyll-theme-hydejack
 favicon:                /assets/img/favicon.png
 apple_touch_icon:       /assets/img/favicon.png
 # Sidebar image and theme color of the site.
-accent_image:          /assets/img/sidebar-bg.jpg
+accent_image:
+  background:           "#8d6481 url(/assets/img/sidebar-bg.jpg) center / cover"
+  overlay:              false
 accent_color:          rgb(201, 137, 190)
 
 # This is used for the `theme-color` meta tag,
