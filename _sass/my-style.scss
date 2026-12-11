@@ -47,7 +47,7 @@ html body.dark-mode {
   }
   h1::before, h2::before, h3::before, .page-title::before {
     content: "> ";
-    color: rgb(201, 137, 190);
+    color: var(--accent-color);
   }
 }
 
@@ -109,14 +109,8 @@ html body.dark-mode {
 }
 .t-shot {
   position: relative; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 1px solid #2f5a37;
-  img { width: 100%; height: 100%; object-fit: cover; object-position: top left; margin: 0; display: block;
-        filter: grayscale(1) contrast(1.15) brightness(.85); transition: filter .2s ease; }
-  &::before { content: ""; position: absolute; inset: 0; z-index: 1; background: rgba(91,227,107,.26); mix-blend-mode: multiply; transition: opacity .2s ease; }
-  &::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
-             background: repeating-linear-gradient(to bottom, rgba(0,0,0,.25) 0 1px, transparent 1px 3px); }
+  img { width: 100%; height: 100%; object-fit: cover; object-position: top left; margin: 0; display: block; }
 }
-.t-card:hover .t-shot img, .t-card:focus-visible .t-shot img { filter: none; }
-.t-card:hover .t-shot::before, .t-card:focus-visible .t-shot::before { opacity: 0; }
 .t-body { padding: .8rem .9rem .9rem; display: flex; flex-direction: column; gap: .4rem; flex: 1; }
 .t-id { color: var(--dim); font-size: .76rem; }
 .t-title { color: #fff; font-weight: 600; font-size: 1.02rem; letter-spacing: .03em; text-transform: uppercase; }
@@ -126,7 +120,7 @@ html body.dark-mode {
 .t-pf { color: var(--pink); font-size: .82rem; margin-top: 1rem !important; display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
 .t-who { display: grid; grid-template-columns: max-content 1fr; gap: .15rem 1.2rem; margin: .5rem 0 .8rem; }
 @media screen and (max-width: 640px) { .t-who { gap: .1rem .8rem; } }
-@media (prefers-reduced-motion: reduce) { .term a.t-card, .t-shot img, .t-shot::before { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .term a.t-card { transition: none; } }
 
 // Resume page: readable contact line and download button in both modes
 .resume-contact { color: #7d3f70; }
@@ -250,7 +244,6 @@ $crt-dark:  #cbbfa6;  /* monitor plastic, shadow */
 
 .term .t-cur { background: $t-pink; }
 
-.term .t-shot::before { background-color: rgba(232, 155, 211, .28); }
 /* Wider content column on large screens */
 @media screen and (min-width: 1200px) {
   .content { max-width: 60rem; }
@@ -298,4 +291,25 @@ body.dark-mode .term {
 @media screen and (max-width: 640px) {
   .term .t-win { margin: -.9rem -.9rem .8rem; }
   .t-win-grip { width: 28px; }
+}
+
+/* ---------- Readable link and prompt color ----------
+   The theme pink (rgb 201,137,190) is only 2.4:1 on the cream page.
+   Light mode uses a deeper plum-pink (5.0:1); dark mode keeps the original pink (5.9:1). */
+html body, html body.light-mode {
+  --accent-color: #9b4a87;
+  --accent-color-faded: rgba(155, 74, 135, .5);
+  --accent-color-darkened: #873f75;
+}
+html body.dark-mode {
+  --accent-color: rgb(201, 137, 190);
+  --accent-color-faded: rgba(201, 137, 190, .5);
+  --accent-color-darkened: #b77aac;
+}
+@media screen and (prefers-color-scheme: dark) {
+  html body:not(.light-mode) {
+    --accent-color: rgb(201, 137, 190);
+    --accent-color-faded: rgba(201, 137, 190, .5);
+    --accent-color-darkened: #b77aac;
+  }
 }
