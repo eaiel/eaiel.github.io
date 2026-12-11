@@ -1,0 +1,32 @@
+{%- comment -%}
+  One project card, built from the `card:` fields at the top of a file in _projects/.
+  Usage: {% include project-card.html project=p %}
+{%- endcomment -%}
+{%- assign p = include.project -%}
+{%- assign c = p.card -%}
+{%- assign shots = '/assets/img/projects/' | relative_url -%}
+<div class="term pj" id="{{ c.code | downcase }}">
+<div class="t-win" aria-hidden="true"><span class="t-win-btns"><i></i><i></i><i></i></span><span>{{ c.code | downcase }}.exe</span><span class="t-win-grip"></span></div>
+<p class="t-id">{{ c.code }}  //  {{ c.category | upcase }}</p>
+<h2 class="pj-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h2>
+<p class="pj-line">{{ c.summary }}</p>
+<div class="pj-grid">
+  <a class="pj-hero-link" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true"><img class="pj-hero" src="{{ shots }}{{ c.hero }}" alt="" loading="lazy"></a>
+  <div>
+    {%- if c.glance %}<p class="pj-glance">{{ c.glance }}</p>{% endif %}
+    <ul class="pj-list">
+      {%- for h in c.highlights %}<li>{{ h }}</li>{% endfor %}
+    </ul>
+    {%- if c.tags %}<p class="t-tags">{{ c.tags | join: "  " }}</p>{% endif %}
+  </div>
+</div>
+{%- if c.strip %}
+<div class="pj-strip">
+  {%- for s in c.strip %}<figure><img src="{{ shots }}{{ s.img }}" alt="{{ s.caption }}" loading="lazy"><figcaption>{{ s.caption }}</figcaption></figure>{% endfor %}
+</div>
+{%- endif %}
+{%- if c.links %}
+<p class="pj-labs"><span class="t-dim">LABS</span>{% for l in c.links %}<a href="{{ l.url | relative_url }}">{{ l.label }}</a>{% endfor %}</p>
+{%- endif %}
+<p class="t-pf"><span>&gt; <a href="{{ p.url | relative_url }}">{{ c.cta | default: "Open project" }}</a></span></p>
+</div>

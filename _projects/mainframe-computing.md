@@ -8,6 +8,39 @@ description: >
 date: 2026-10-01
 permalink: /projects/mainframe-computing/
 sitemap: false
+pinned: true
+card:
+  code: PRJ001
+  category: IBM Z
+  summary: Hands-on work on IBM Z, from first login to batch jobs, scripting, and Linux.
+  glance: 5 labs · z/OS, JCL, REXX, LinuxONE
+  highlights:
+    - Logged into z/OS through a 3270 emulator and navigated TSO/ISPF, the catalog, and system libraries
+    - Built and submitted JCL batch jobs from scratch, then used SORT on a customer file
+    - Wrote four REXX programs, from user input to a sum and average calculator
+    - Stood up Ubuntu on IBM LinuxONE, connected over SSH, and installed MySQL
+  tags: [z/OS, TSO/ISPF, JCL, SORT, REXX, LinuxONE, SSH]
+  hero: mainframe/zos-ispf/lab1-view-entry-panel.png
+  hero_alt: ISPF View Entry panel on z/OS
+  strip:
+    - img: mainframe/jcl/sort-03-data-after-sort.png
+      caption: SORT output
+    - img: mainframe/rexx/lab4-sum-average-run.png
+      caption: REXX calculator
+    - img: mainframe/linux/mysql-databases.png
+      caption: MySQL on LinuxONE
+  links:
+    - label: z/OS + ISPF
+      url: /projects/mainframe-computing/zos-ispf/
+    - label: Datasets
+      url: /projects/mainframe-computing/datasets/
+    - label: JCL + SORT
+      url: /projects/mainframe-computing/jcl/
+    - label: REXX
+      url: /projects/mainframe-computing/rexx/
+    - label: LinuxONE
+      url: /projects/mainframe-computing/linuxone/
+  cta: Open the full mainframe journey
 ---
 
 {% include mainframe-style.html %}

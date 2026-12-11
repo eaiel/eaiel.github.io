@@ -5,6 +5,28 @@ description: >
   Building and securing wired and wireless networks in Cisco Packet Tracer, and planning a wireless site survey.
 permalink: /projects/wireless-networking/
 sitemap: false
+date: 2026-10-01
+card:
+  code: PRJ002
+  category: Networking
+  summary: Building, connecting, and securing wired and wireless networks, then proving they work.
+  glance: 4 networks + a site survey plan · Cisco Packet Tracer
+  highlights:
+    - Set up wireless routers and verified connectivity with ping tests (0% loss)
+    - Joined a WPA2-secured wireless LAN to an enterprise network segmented into VLANs
+    - Connected a home network through a cable modem to a routed WAN
+    - Planned a wireless site survey and compared survey tools
+  tags: [Packet Tracer, 802.11, WPA2, VLANs, Routing]
+  hero: wireless/lab4-topology.png
+  hero_alt: Enterprise LAN with VLANs joined to a WPA2 wireless LAN
+  strip:
+    - img: wireless/lab2-topology.png
+      caption: Wireless router setup
+    - img: wireless/lab2-ping.png
+      caption: "Ping: 0% loss"
+    - img: wireless/lab5-topology.png
+      caption: Home network to WAN
+  cta: Open the full networking project
 ---
 
 {% include wireless-style.html %}

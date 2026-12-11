@@ -8,6 +8,20 @@ description: >
 date: 2026-11-20
 permalink: /projects/ai-security-policy/
 sitemap: false
+card:
+  code: PRJ003
+  category: Security governance
+  summary: Researched and drafted an AI acceptable use policy for a multi-brand restaurant group, presented to the IT director.
+  glance: Assessment + 7-page policy · presented July 2026
+  highlights:
+    - Assessed the AI platform's security controls against official vendor documentation
+    - Classified restaurant data (card data, guest info, payroll) into Restricted, Internal, and Public
+    - Found a Microsoft 365 Conditional Access gap most reviews miss
+    - Designed compensating controls for features the plan tier lacks
+  tags: [Risk assessment, Data classification, M365 / Entra ID, Policy writing]
+  hero: ai-policy/policy-page-1.png
+  hero_alt: First page of the AI acceptable use policy
+  cta: Read the case study and policy
 ---
 
 <div class="term" style="margin-top:2rem">
